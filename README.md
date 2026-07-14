@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # FORQ - Landing Page Premium
 
 Site institucional para a FORQ, um projeto independente de criação de sites e landing pages para pequenos negócios, profissionais autônomos e projetos em fase inicial.
@@ -30,6 +29,3 @@ npm start
 ## Posicionamento
 
 A copy apresenta a FORQ como um projeto independente: profissional, direto e confiável, sem prometer resultados irreais ou parecer uma empresa maior do que é.
-=======
-# FORQ
->>>>>>> 42c1f0ea04f1e53e9cf98cde09dc1e977154b841
